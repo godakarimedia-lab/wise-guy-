@@ -1,0 +1,107 @@
+body {
+    font-family: 'Times New Roman', serif;
+    background-color: #1a1a1a; /* Darker, grittier background */
+    color: #e0e0e0;
+    text-align: center;
+    margin: 0;
+    padding-top: 20px;
+}
+
+h1 {
+    color: #f1c40f; /* Gold/Yellow for the Goodfellas logo feel */
+    margin-bottom: 10px;
+}
+
+/* --- Scoreboard --- */
+#scoreboard {
+    margin: 15px auto;
+    width: 800px;
+    font-size: 2em;
+    font-weight: bold;
+    padding: 10px;
+    background-color: #2c3e50;
+    border: 2px solid #e74c3c; /* Aggressive Red Border */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.team-score.blue { color: #3498db; }
+.team-score.red { color: #c0392b; }
+#target-score { color: #f1c40f; }
+
+/* --- Game Container & Canvas --- */
+#game-container {
+    width: 800px;
+    margin: 20px auto;
+    border: 5px solid #e74c3c;
+    position: relative;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.7);
+}
+
+#moba-map {
+    background-color: #34495e;
+    display: block;
+}
+
+/* --- Player UI --- */
+#player-ui {
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.95);
+    border-top: 2px solid #e74c3c;
+    text-align: left;
+}
+
+#hero-name {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #f1c40f;
+    margin-bottom: 5px;
+}
+
+/* --- Resource Bars --- */
+.bar.primary { background-color: #2ecc71; } /* Juice (Green) */
+.bar.ultimate { background-color: #e67e22; } /* Paranoia (Orange) */
+
+/* --- Abilities --- */
+#abilities {
+    text-align: center;
+    padding-top: 10px;
+}
+
+#abilities button {
+    padding: 10px 15px;
+    margin: 5px;
+    background-color: #c0392b;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    font-weight: bold;
+}
+
+#abilities button:hover { background-color: #e74c3c; }
+#abilities button:disabled { background-color: #555; cursor: not-allowed; }
+
+/* --- Rage Visuals --- */
+.raging {
+    box-shadow: 0 0 20px 5px #e74c3c;
+    border-color: #f1c40f !important;
+}
+
+#rage-button.ready {
+    background-color: #f1c40f;
+    color: #1a1a1a;
+    animation: pulse 1s infinite alternate;
+}
+
+@keyframes pulse {
+    from { transform: scale(1.0); }
+    to { transform: scale(1.05); }
+}
+
+.guard-key {
+    font-size: 0.8em;
+    margin-top: 10px;
+    color: #ccc;
+}
